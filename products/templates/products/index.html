@@ -2,7 +2,7 @@
 {% load static %}
 
 {% block css %}
-    <link href="{% static 'vendor/css/index.css' %}" rel="stylesheet">
+    <link href="{% static 'vendor/css/index1.css' %}" rel="stylesheet">
 {% endblock %}
 
 {% block content %}
@@ -10,21 +10,56 @@
     <!--    <div class="alert alert-light text-center" role="alert">-->
     <!--        Информационное сообщение-->
     <!--    </div>-->
+        
     <div class="container">
         <div class="row">
             <div class="col-lg-6">
                 <h1 class="mt-5">Store</h1>
+                <br>
+                <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    <img src="{% static 'vendor/img/2.jpg' %}" class="d-block w-100" alt="1.jpg">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Создай свой уникальный образ</h5>
+                        <p>Вдохновение будущего: модельный ряд 2026 года</p>
+                    </div>
+                    </div>
+                    <div class="carousel-item">
+                    <img src="{% static 'vendor/img/1.jpg' %}" class="d-block w-100" alt="2.jpg">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Будь ярче с платьями нашего бренда</h5>
+                            <p>Удивляй, радуй, блестай</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                    <img src="{% static 'vendor/img/3.jpg' %}" class="d-block w-100" alt="3.jpg">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Чувствуй себя уверенно в каждом моменте</h5>
+                            <p>Для тех, кто ценит стиль и комфорт</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                <br>
                 <p>
                     Новые образы и лучшие бренды на Store.
                     Бесплатная доставка по всему миру! Аутлет: до -70% Собственный бренд. -20% новым покупателям.
                 </p>
+                <br>
                 <button id="start-purchase-btn" type="button" class="btn btn-lg">
-                    <a id="start-purchase-link" href="{% url 'products' %}">
+                    <a id="start-purchase-link" href="{% url 'products:index' %}">
                         Начать покупки
                     </a>
                 </button>
+
+                
             </div>
         </div>
     </div>
+
+
+
+
 </section>
 {% endblock %}
